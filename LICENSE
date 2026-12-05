@@ -1,0 +1,44 @@
+QiaoBi FOC Studio — Terms of use
+
+Copyright (C) 2026 GitHub account chenzy7115. All rights reserved.
+
+This repository distributes the QiaoBi FOC Studio desktop application as a
+compiled Windows installer only. No source code is published or licensed here.
+
+You may
+
+  - download and install the application for personal, research or internal
+    use;
+  - use it with any device that implements the QiaoBi FOC protocol.
+
+You may not
+
+  - reverse engineer, decompile or disassemble the application;
+  - redistribute, resell, sublicense or mirror the installer;
+  - remove or alter copyright notices.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The application bundles third-party open-source components that remain under
+their own licenses; see THIRD_PARTY_LICENSES.md.
+
+----------------------------------------------------------------------
+
+本仓库仅分发已编译的 Windows 安装包，不公开也不授权任何源代码。
+
+允许：下载并安装本软件用于个人、研究或内部用途；与任何实现 QiaoBi FOC
+协议的设备配合使用。
+
+禁止：反向工程、反编译或反汇编本软件；再分发、转售、转授权或镜像安装包；
+移除或篡改版权声明。
+
+本软件按「现状」提供，不附带任何明示或暗示的担保，作者与版权持有人不对
+任何索赔、损害或其他责任负责。
+
+安装包内含的第三方开源组件遵循其各自许可证，见 THIRD_PARTY_LICENSES.md。
