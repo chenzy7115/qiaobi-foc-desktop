@@ -34,7 +34,7 @@ published here.
 | | |
 |---|---|
 | Latest release | [v0.1.0](https://github.com/chenzy7115/qiaobi-foc-desktop/releases/latest) |
-| File | `foc-desktop-0.1.0-setup.exe` (118 MB) |
+| File | `foc-desktop-0.1.0-setup.exe` (123,046,005 bytes, about 118 MiB) |
 | SHA-256 | `52263b3e5e9eeda80fc9e28a3c4e1da8d7635ee0080b56e1d754b65b229f0bce` |
 
 Verify the download (cmd or PowerShell):

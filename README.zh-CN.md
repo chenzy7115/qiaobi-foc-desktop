@@ -31,7 +31,7 @@ WiFi 连接设备，可以获取电机控制权、整定电流 / 速度 / 位置
 | | |
 |---|---|
 | 最新版本 | [v0.1.0](https://github.com/chenzy7115/qiaobi-foc-desktop/releases/latest) |
-| 文件 | `foc-desktop-0.1.0-setup.exe`（118 MB） |
+| 文件 | `foc-desktop-0.1.0-setup.exe`（123,046,005 字节，约 118 MiB） |
 | SHA-256 | `52263b3e5e9eeda80fc9e28a3c4e1da8d7635ee0080b56e1d754b65b229f0bce` |
 
 校验下载文件（cmd 或 PowerShell 均可）：
