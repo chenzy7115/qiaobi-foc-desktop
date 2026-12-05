@@ -26,6 +26,52 @@ WiFi 连接设备，可以获取电机控制权、整定电流 / 速度 / 位置
 
 ---
 
+## 界面截图
+
+> 截图使用协议兼容的演示设备拍摄：未连接真实电机，也从未使能输出。
+
+**控制 —— 模式、目标、参数与实时遥测**
+
+<img src="assets/screenshots/control.png" width="880" alt="控制页：实时遥测曲线">
+
+**上电前安全检查与连接**
+
+<img src="assets/screenshots/safety-check.png" width="880" alt="六项上电前安全检查">
+
+<img src="assets/screenshots/connect.png" width="880" alt="连接设备：USB 串口、WiFi 自动发现或设备热点">
+
+**设备现状、控制权与 WiFi**
+
+<img src="assets/screenshots/device-state.png" width="880" alt="设备现状、网络状态与控制权">
+
+**手感 —— KNOB 效果与 LINK 联动**
+
+<img src="assets/screenshots/haptics.png" width="880" alt="手感实验室：KNOB 效果与 LINK 联动">
+
+**测试 —— 带推荐值的标定计划**
+
+<img src="assets/screenshots/tests.png" width="880" alt="体检测试计划">
+
+**配置备份 —— 读取、对比与恢复**
+
+<img src="assets/screenshots/config-backup.png" width="880" alt="配置备份与逐字段对比">
+
+**记录回放 —— CSV 遥测与目标重发**
+
+<img src="assets/screenshots/record-replay.png" width="880" alt="遥测记录与跟踪误差统计">
+
+**轨迹 —— 形状编辑与 TRAJ 执行**
+
+<img src="assets/screenshots/trajectory.png" width="880" alt="轨迹编辑器">
+
+**关于页与暗色主题**
+
+<img src="assets/screenshots/about.png" width="880" alt="关于页">
+
+<img src="assets/screenshots/control-dark.png" width="880" alt="暗色主题下的控制页">
+
+---
+
 ## 下载
 
 | | |

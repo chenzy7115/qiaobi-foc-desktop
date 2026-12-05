@@ -29,6 +29,53 @@ published here.
 
 ---
 
+## Screenshots
+
+> Captured with a protocol-compatible demo device. No motor was connected and
+> the output was never enabled.
+
+**Control — modes, targets, parameters and live telemetry**
+
+<img src="assets/screenshots/control.png" width="880" alt="Control tab with live telemetry curves">
+
+**Pre-power safety check and connection**
+
+<img src="assets/screenshots/safety-check.png" width="880" alt="Six-item pre-power safety check">
+
+<img src="assets/screenshots/connect.png" width="880" alt="Connect device: USB serial, WiFi discovery or device hotspot">
+
+**Device state, control ownership and WiFi**
+
+<img src="assets/screenshots/device-state.png" width="880" alt="Device state, network status and control lock">
+
+**Haptics — KNOB effects and LINK coupling**
+
+<img src="assets/screenshots/haptics.png" width="880" alt="Haptics lab: KNOB effects and LINK coupling">
+
+**Tests — calibration plan with recommended values**
+
+<img src="assets/screenshots/tests.png" width="880" alt="Calibration test plan">
+
+**Config backup — read, compare and restore**
+
+<img src="assets/screenshots/config-backup.png" width="880" alt="Configuration backup and field-by-field comparison">
+
+**Recording & replay — CSV telemetry and target replay**
+
+<img src="assets/screenshots/record-replay.png" width="880" alt="Telemetry recording with tracking error summary">
+
+**Trajectory — shape editor and TRAJ execution**
+
+<img src="assets/screenshots/trajectory.png" width="880" alt="Trajectory editor">
+
+**About and dark theme**
+
+<img src="assets/screenshots/about.png" width="880" alt="About dialog">
+
+<img src="assets/screenshots/control-dark.png" width="880" alt="Control tab in dark theme">
+
+---
+
 ## Download
 
 | | |

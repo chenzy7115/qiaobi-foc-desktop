@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Documentation
+
+- Interface screenshots for every tab, the safety check, the About dialog and
+  the dark theme (English and Simplified Chinese README).
+
 ## v0.1.0 — 2026-12-05
 
 First public release of the Windows installer.
